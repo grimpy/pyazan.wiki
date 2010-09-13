@@ -6,6 +6,4 @@ which uses so far:
 python
 notify-python
 pygtk
-
-h3. Future:
-pyalsa: azan sound (optional)
+gst-python
