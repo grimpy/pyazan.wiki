@@ -1,10 +1,11 @@
-Welcome to the pyazan wiki!
+h2. Pyazan
 
+h3. Current
 This is supposly gonna be a prayer time program WIP
 which uses so far:
 python
 notify-python
+pygtk
 
-Future:
-pygtk: frontend mainly for configuration
+h3. Future:
 pyalsa: azan sound (optional)
