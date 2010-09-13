@@ -1,1 +1,10 @@
 Welcome to the pyazan wiki!
+
+This is supposly gonna be a prayer time program WIP
+which uses so far:
+python
+notify-python
+
+Future:
+pygtk: frontend mainly for configuration
+pyalsa: azan sound (optional)
